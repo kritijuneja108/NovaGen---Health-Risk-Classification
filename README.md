@@ -4,6 +4,11 @@ A supervised machine learning project that classifies individuals as healthy or 
 ## Objective: 
 Support NovaGen Research Labs in selecting eligible participants for clinical trials and grouping the population for risk-based outcome comparisons. 
 
+##Dataset:
+**Source File:** 24_novagen.csv
+**Scale:** 9,800 unique volunteer health records collected across observational studies (independent rows with no duplicates to avoid sampling bias)
+**Features:** numerical and categorical health indicators covering physiological measurements, lifestyle factors, and medical history attributes.
+
 ## Models Evaluated:
 - **Logistic Regression**(Linear Model)
 - **K-Nearest-Neighbors**(Distance-Based)
